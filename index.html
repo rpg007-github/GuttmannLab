@@ -1988,6 +1988,13 @@ body.dark-mode #darkModeToggle {
     margin-top: 10px;
 }
 
+.news-card:hover { transform: translateY(-4px); box-shadow: 0 8px 20px rgba(0,0,0,0.12) !important; }
+body.dark-mode #latestNews { background: #0f0f23; border-color: #3b4261; }
+body.dark-mode #latestNews h2 { color: #7aa2f7; }
+body.dark-mode .news-card { background: #1a1a2e !important; }
+body.dark-mode .news-card strong { color: #7aa2f7 !important; }
+body.dark-mode .news-card span { color: #adb5bd !important; }
+@media (max-width: 768px) { #latestNews { padding: 20px !important; } }
     </style>
     <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XFWF5H8X3L"></script>
@@ -2091,12 +2098,53 @@ gtag('config', 'G-XFWF5H8X3L');
     </div>
 </section>
 
+<!-- Latest Lab News (fills itself from news-posts.json) -->
+<section id="latestNews" aria-labelledby="latestNewsHeading" style="padding: 30px 40px; background: white; border-bottom: 1px solid #e9ecef;">
+    <div style="max-width: 1000px; margin: 0 auto;">
+        <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 18px; flex-wrap: wrap;">
+            <h2 id="latestNewsHeading" style="color: #004C97; margin: 0; font-size: 1.5em;">📰 Latest Lab News</h2>
+            <a href="news.html" style="margin-left: auto; color: #007A33; font-weight: 600; text-decoration: none;">All news →</a>
+        </div>
+        <div id="latestNewsList" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px;">
+            <p style="color: #666; margin: 0;">Read our latest research explainers, caregiver resources and program updates on the <a href="news.html" style="color: #007A33; font-weight: 600;">Lab News page</a>.</p>
+        </div>
+    </div>
+</section>
+<script>
+(function () {
+    var list = document.getElementById('latestNewsList');
+    if (!list || !window.fetch) return;
+    function esc(t) { var d = document.createElement('div'); d.textContent = t == null ? '' : String(t); return d.innerHTML; }
+    function niceDate(d) {
+        var p = String(d).split('-');
+        var dt = new Date(+p[0], +p[1] - 1, +p[2]);
+        return isNaN(dt) ? esc(d) : dt.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+    }
+    fetch('news-posts.json', { cache: 'no-cache' })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(function (posts) {
+            if (!Array.isArray(posts) || !posts.length) return;
+            posts.sort(function (a, b) { return String(b.date).localeCompare(String(a.date)); });
+            list.innerHTML = posts.slice(0, 3).map(function (p) {
+                return '<a href="news-' + encodeURIComponent(p.slug) + '.html" class="news-card" style="display: block; background: #f8f9fa; border-radius: 12px; padding: 20px; text-decoration: none; color: inherit; border-left: 4px solid #007A33; box-shadow: 0 2px 8px rgba(0,0,0,0.06); transition: transform 0.3s, box-shadow 0.3s;">'
+                    + '<span style="display: inline-block; background: #e3ecf7; color: #004C97; padding: 3px 10px; border-radius: 50px; font-size: 0.75em; font-weight: 600;">' + esc(p.category) + '</span>'
+                    + '<span style="display: block; color: #666; font-size: 0.85em; margin: 8px 0 6px;">' + niceDate(p.date) + '</span>'
+                    + '<strong style="display: block; color: #004C97; font-size: 1.05em; line-height: 1.4; margin-bottom: 8px;">' + esc(p.title) + '</strong>'
+                    + '<span style="display: block; color: #444; font-size: 0.92em; line-height: 1.5;">' + esc(p.summary) + '</span>'
+                    + '</a>';
+            }).join('');
+        })
+        .catch(function () { /* keep the fallback link */ });
+})();
+</script>
+
 
     <div class="tabs">
     <div class="tab active" data-tab="students">Students</div>
     <div class="tab" data-tab="outcomes">Where They Are Now</div>
     <div class="tab" data-tab="projects">Research</div>
-<a href="javascript:void(0)" onclick="scrollToJoinSection()" style="margin-left: auto; padding: 20px 30px; background: #007A33; color: white; font-weight: 600; text-decoration: none; display: flex; align-items: center;">Join the Lab →</a>
+<a href="news.html" style="margin-left: auto; padding: 20px 30px; color: #004C97; font-weight: 600; text-decoration: none; display: flex; align-items: center;">📰 Lab News</a>
+<a href="javascript:void(0)" onclick="scrollToJoinSection()" style="padding: 20px 30px; background: #007A33; color: white; font-weight: 600; text-decoration: none; display: flex; align-items: center;">Join the Lab →</a>
 </div>
 
         <div class="tab-content active" id="students-content">

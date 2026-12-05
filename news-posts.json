@@ -1,39 +1,74 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://guttmannlab.org/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://guttmannlab.org/news.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://guttmannlab.org/guttmann-cv.pdf</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://guttmannlab.org/news-alzheimers-blood-tests.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://guttmannlab.org/news-new-web-address.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://guttmannlab.org/news-neuronauts-scholars-program.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-</urlset>
+[
+  {
+    "slug": "new-web-address",
+    "title": "The Guttmann Research Lab has a new home on the web",
+    "date": "2026-11-24",
+    "category": "Lab news",
+    "summary": "The lab website now lives at guttmannlab.org, with an updated CV, a news page, and regular posts on Alzheimer's research, caregiver resources and student programs.",
+    "keywords": [
+      "Guttmann Research Lab",
+      "Alzheimer's disease research",
+      "University of West Florida",
+      "undergraduate research"
+    ],
+    "body_html": "<p>The Guttmann Research Lab website now has its own address: <a href=\"https://guttmannlab.org/\">guttmannlab.org</a>. Everything that was on the old address is here, and the old address forwards visitors to the new one.</p>\n<h2>What you will find on the site</h2>\n<p>The lab studies Alzheimer's disease and related dementias at the University of West Florida. The main site describes our research projects, including our work on early detection with phage display technology and a study of how robotic pets may help family caregivers of people living with dementia. It also introduces the undergraduate researchers who make the work possible and shows where our alumni go next.</p>\n<h2>What is new</h2>\n<p>This news page is new. About once a week we plan to share short, plain language posts in three areas: research explainers that describe what scientists know about Alzheimer's disease and why it matters, practical resources for families and caregivers, and updates on student programs such as the NeuroNauts Scholars Program for high school students and undergraduate research opportunities at UWF.</p>\n<p>You can follow along with the <a href=\"https://guttmannlab.org/feed.xml\">news feed</a> in any feed reader, or just check back here.</p>\n<h2>Join us</h2>\n<p>Students interested in research are welcome to explore the <a href=\"https://guttmannlab.org/\">main site</a> and reach out. Our curriculum vitae is also available as an <a href=\"https://guttmannlab.org/guttmann-cv.pdf\">accessible PDF</a>.</p>"
+  },
+  {
+    "slug": "neuronauts-scholars-program",
+    "title": "NeuroNauts Scholars: how a summer neuroscience program for high school students works",
+    "date": "2026-11-24",
+    "category": "Program update",
+    "summary": "The NeuroNauts Scholars Program places high school students from Escambia and Santa Rosa Counties in University of West Florida research labs for eight weeks. Here is how it works and how selection happens.",
+    "keywords": [
+      "NeuroNauts Scholars Program",
+      "high school summer research Pensacola",
+      "NIH R25",
+      "neuroscience research for high school students",
+      "University of West Florida"
+    ],
+    "body_html": "<p>The NeuroNauts Scholars Program is an eight week summer research experience at the University of West Florida for high school juniors and seniors from Escambia and Santa Rosa Counties. It is funded by a five year R25 grant from the National Institute of Neurological Disorders and Stroke, part of the National Institutes of Health.</p>\n<h2>What scholars do</h2>\n<p>Each scholar works 40 hours per week in an active UWF research laboratory, paired with a faculty mentor based on their interests. The work is real, ongoing research, not a simulated exercise. Alongside lab time, scholars take part in weekly seminars, scientific writing and data interpretation workshops, and NIH required training on research ethics and responsible conduct. The summer ends with a formal research symposium where scholars present their work. Scholars receive a $4,500 stipend.</p>\n<h2>The first cohort</h2>\n<p>The inaugural program ran from June 1 through July 24, 2026. Eight scholars were chosen from more than 20 applicants, who came from nearly every high school in the Pensacola region.</p>\n<h2>How selection works</h2>\n<p>Selection starts with a faculty eligibility screen. A review panel then reads academic records, personal statements and teacher recommendations, and about a dozen finalists are interviewed in person on campus. The final group is chosen to reflect the region and to include students who will benefit most from the experience.</p>\n<h2>Learn more or apply</h2>\n<p>Applications open each spring. The program website has current details, deadlines and information about the 2026 cohort: <a href=\"https://sites.google.com/uwf.edu/uwfneuronautsinfo/home\">NeuroNauts program website</a>. The NeuroNauts program is directed by Dr. Rodney Guttmann of the UWF Department of Biology. You can also see how it fits into the lab's work on the <a href=\"https://guttmannlab.org/\">Guttmann Research Lab home page</a>.</p>",
+    "sources": [
+      {
+        "title": "NeuroNauts Scholars Program website",
+        "url": "https://sites.google.com/uwf.edu/uwfneuronautsinfo/home"
+      }
+    ]
+  },
+  {
+    "slug": "alzheimers-blood-tests",
+    "title": "Can a blood test detect Alzheimer's disease? What families should know",
+    "date": "2026-12-05",
+    "category": "Research explainer",
+    "summary": "Several blood tests can now help doctors check for Alzheimer's related brain changes. Here is what they measure, who they are for, and what a result really means.",
+    "keywords": [
+      "Alzheimer's blood test",
+      "pTau217",
+      "blood biomarkers",
+      "Alzheimer's diagnosis",
+      "amyloid"
+    ],
+    "body_html": "<p>For most of the history of Alzheimer's research, the only ways to see the disease's hallmark changes in a living person were a PET brain scan or a spinal tap to collect cerebrospinal fluid. Both work well, but scans are expensive and not available everywhere, and a spinal tap is something many people would rather avoid. Over the past two years, that picture has started to change. Blood tests are now part of the toolkit.</p>\n<h2>What these tests measure</h2>\n<p>Alzheimer's disease involves two proteins that build up in the brain. Amyloid beta clumps into plaques between nerve cells, and tau collects into tangles inside them. Small amounts of these proteins, or chemically modified forms of them, leak into the blood. One form of tau, called pTau217, has turned out to track especially closely with amyloid plaques in the brain. Some tests measure pTau217 alone, while others compare it with amyloid beta 42 and report a ratio.</p>\n<h2>Where things stand</h2>\n<p>In May 2025, the U.S. Food and Drug Administration cleared the first blood test meant to help diagnose Alzheimer's disease, the Lumipulse pTau217 to amyloid beta 42 ratio test, for adults 55 and older who already show signs of cognitive decline. In the study the FDA reviewed, most people with a positive result had plaques confirmed by a scan or spinal fluid test, and most people with a negative result did not. A second test, Elecsys pTau181, was cleared in October 2025 to help rule out Alzheimer's in people with symptoms. In August 2026, a test measuring pTau217 alone was cleared to help rule plaques in or out for adults 55 and older.</p>\n<h2>What a result does and does not mean</h2>\n<p>These tests are designed for people who already have memory or thinking problems, not for healthy people who are curious about their risk. The Alzheimer's Association published its first clinical guideline on blood tests in 2025. It says a blood test should come after a full evaluation by a clinician and should never replace one. Depending on how accurate a particular test is, a negative result may help rule Alzheimer's out, while a positive result may still need confirmation with a scan or spinal fluid test.</p>\n<p>That matters for families. Memory problems have many causes, some of them treatable, such as medication side effects, thyroid problems, low vitamin B12, depression or poor sleep. A blood test answers one narrow question about brain proteins. It cannot explain everything a person is experiencing.</p>\n<h2>Why we care about this in the lab</h2>\n<p>Our own work focuses on finding new molecular markers of Alzheimer's disease, including changes to the tau protein. Seeing blood based testing reach the clinic shows how far biomarker research has come, and how much careful work is still needed to make these tools accurate for everyone.</p>\n<h2>If you are worried about memory changes</h2>\n<p>Talk with a primary care doctor first. They can check for other causes, decide whether more testing makes sense, and refer you to a specialist if needed. The <a href=\"https://www.alz.org/help-support/resources/helpline\">Alzheimer's Association 24/7 Helpline</a> at 1 800 272 3900 is also a good place to start with questions.</p>",
+    "sources": [
+      {
+        "title": "FDA: FDA Clears First Blood Test Used in Diagnosing Alzheimer's Disease (May 2025)",
+        "url": "https://www.fda.gov/news-events/press-announcements/fda-clears-first-blood-test-used-diagnosing-alzheimers-disease"
+      },
+      {
+        "title": "ABC7: FDA clears blood test to help rule out Alzheimer's disease in people showing symptoms (October 2025)",
+        "url": "https://abc7.com/post/fda-clears-blood-test-help-rule-alzheimers-disease-people-showing-symptoms/18004692/"
+      },
+      {
+        "title": "AJMC: FDA Clears First Single Biomarker Blood Test for Alzheimer Disease (August 2026)",
+        "url": "https://www.ajmc.com/view/fda-clears-first-single-biomarker-blood-test-for-alzheimer"
+      },
+      {
+        "title": "Alzheimer's Association: Clinical Practice Guideline on Blood Based Biomarkers",
+        "url": "https://aaic.alz.org/releases-2025/clinical-practice-guideline-blood-based-biomarkers.asp"
+      },
+      {
+        "title": "Palmqvist et al., Alzheimer's & Dementia, 2025 (PubMed)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40729527/"
+      }
+    ]
+  }
+]

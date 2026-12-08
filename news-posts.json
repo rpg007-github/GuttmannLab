@@ -70,5 +70,34 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/40729527/"
       }
     ]
+  },
+  {
+    "slug": "sundowning-evening-confusion",
+    "title": "Why is my mother more confused in the evening? Understanding sundowning",
+    "date": "2026-12-07",
+    "category": "Caregiver resource",
+    "summary": "Confusion and agitation that get worse late in the day have a name: sundowning. Here is what is known, what is not, and practical steps for families.",
+    "keywords": [
+      "sundowning",
+      "dementia caregivers",
+      "Alzheimer's disease",
+      "evening confusion",
+      "caregiver support"
+    ],
+    "body_html": "<p>Many families describe the same pattern. A parent with dementia is fairly settled in the morning, then by late afternoon becomes restless, anxious or more confused, and the evening is hard for everyone. If you have seen this, you are not imagining it. It has a name: sundowning.</p>\n<h2>What sundowning is</h2>\n<p>Sundowning means that confusion, anxiety, agitation and restlessness get worse in the late afternoon and evening, and sometimes continue overnight. It is described in people with Alzheimer's disease and other dementias, and it tends to be more common in later stages. It can look different from one day to the next. A person may pace, follow a caregiver from room to room, become tearful, or struggle to sleep.</p>\n<h2>What we know and what we do not</h2>\n<p>The exact cause has not been identified. The explanations usually offered are practical ones: tiredness after a long day of trying to make sense of surroundings that feel unfamiliar, dim light that makes shadows and shapes easy to misread, and the tension a person picks up from the voices and body language around them. These are reasonable ideas, not a proven mechanism, and we cannot yet predict who will sundown.</p>\n<h2>Look for a trigger first</h2>\n<p>Because the cause is unclear, the useful question is what changed. Pain, poor sleep, constipation, a urinary tract infection, depression, hearing or vision problems, and medication interactions can all make confusion worse, and several of these can be treated. Noise, clutter, a crowded room or a change in routine can also set off an episode. A short note about what happened in the hour before each episode often shows a pattern.</p>\n<h2>Things families try</h2>\n<ul>\n<li>Keep meals, activity and bedtime on a steady schedule, and put appointments, bathing and outings in the morning, when the person is usually more alert.</li>\n<li>Get time outdoors in daylight, and light the home well before dusk.</li>\n<li>Serve a larger lunch and a lighter supper, and limit caffeine, alcohol and long afternoon naps.</li>\n<li>Keep evenings quiet by turning down the television and saving chores for earlier.</li>\n<li>During an episode, speak calmly, do not argue, and try a snack, a walk, a photo album or favorite music. Avoid physical restraint, which can increase agitation.</li>\n</ul>\n<p>Please ask a doctor before giving any over the counter sleep aid, because many of them can make confusion worse.</p>\n<h2>When to talk with a doctor</h2>\n<p>If these steps are not helping, or if agitation or aggression is getting worse, talk with the person's doctor. It is also worth asking about the best time of day to give medications. If anyone may be in danger, call 911 and say that the person has dementia.</p>\n<h2>Where to get support</h2>\n<p>The Alzheimer's Association lists a helpline at 800.272.3900. Locally, the Council on Aging of West Florida offers a free <a href=\"https://www.caredove.com/coawfla/service/detail/sid/9651\">Pensacola Caregiver Support Group</a>; call 850.432.1475 to ask about it. Caregivers need rest too, and a calmer caregiver tends to mean a calmer evening.</p>",
+    "sources": [
+      {
+        "title": "Alzheimer's Association: Sundowning tip sheet",
+        "url": "https://alz.org/getmedia/d929574d-96ab-4d27-9da9-1224cbc19233/alzheimers-dementia-sundowning-ts.pdf"
+      },
+      {
+        "title": "Harvard Health: Sundowning, what to know if your loved one with dementia experiences late day symptoms",
+        "url": "https://health.harvard.edu/mind-and-mood/sundowning-what-to-know-if-your-loved-one-with-dementia-experiences-late-day-symptoms"
+      },
+      {
+        "title": "Council on Aging of West Florida: Pensacola Caregiver Support Group",
+        "url": "https://www.caredove.com/coawfla/service/detail/sid/9651"
+      }
+    ]
   }
 ]

@@ -99,5 +99,34 @@
         "url": "https://www.caredove.com/coawfla/service/detail/sid/9651"
       }
     ]
+  },
+  {
+    "slug": "how-phage-display-works",
+    "title": "How does phage display work, and why do Alzheimer's researchers use it?",
+    "date": "2026-12-14",
+    "category": "Research explainer",
+    "summary": "Phage display uses viruses that infect bacteria to find peptides that bind a chosen target. Here is how it works, how it applies to Alzheimer's blood markers, and what it cannot tell us yet.",
+    "keywords": [
+      "phage display",
+      "biopanning",
+      "Alzheimer's disease biomarkers",
+      "autoantibodies",
+      "peptide library"
+    ],
+    "body_html": "<p>When a lab says it uses viruses to study Alzheimer's disease, it is fair to wonder what that means. The viruses are bacteriophages, or phages, and they infect bacteria. The technique is called phage display, and it answers a problem researchers face all the time: we know a target, such as a protein in the brain or an antibody in the blood, and we need to find a small molecule that sticks to it.</p>\n<h2>The problem: one match among millions</h2>\n<p>We want a peptide, a short chain of amino acids, that binds a particular target. There are far too many possible sequences to test one at a time. Phage display lets us test millions at once.</p>\n<h2>How the library is built</h2>\n<p>We insert random DNA into the gene for a phage coat protein. Each phage then shows a different short peptide on its surface, and the DNA inside records which peptide it carries. That link means that when a phage binds, we can read its DNA and know the peptide sequence.</p>\n<h2>How the winners are selected</h2>\n<p>The selection is called biopanning. We expose the library to the target, and phages with peptides that fit tend to stick. We wash away the ones that did not stick, then release the ones that held on. Those phages infect fresh bacteria and multiply, which gives a smaller pool with more good binders in it. Researchers usually repeat this three to five times, making the washing tougher each round, and then sequence the DNA of the survivors.</p>\n<p>The method was developed by George Smith in 1985. In 2018 he shared the Nobel Prize in Chemistry with Gregory Winter, who used phage display to evolve antibodies. The first drug from that approach, adalimumab, was approved in 2002 for conditions including rheumatoid arthritis.</p>\n<h2>Where Alzheimer's disease comes in</h2>\n<p>Blood can contain autoantibodies, which are antibodies that react to the body's own proteins. One published study combined phage display with protein microarrays, slides that hold many samples to be tested side by side. It compared serum from 8 people with Alzheimer's disease and 8 healthy controls, then checked candidates in 68 patients and 52 controls. Four peptides could tell the two groups apart.</p>\n<h2>What this cannot tell you yet</h2>\n<p>A peptide that binds well is not the same as a diagnostic test. Phages can stick to plastic and give false hits, and a synthetic peptide may not behave like the one displayed on the phage. The study above was small and needs confirmation in larger and more varied groups. Today, diagnosis relies on spinal fluid tests, PET scans and MRI, and blood tests built on phage display are still under development.</p>\n<h2>If you want to learn more</h2>\n<p>If memory changes are worrying you or someone in your family, a conversation with a doctor is the right place to start. To see how our lab works on these questions, visit the <a href=\"https://guttmannlab.org/\">Guttmann Research Lab home page</a>.</p>",
+    "sources": [
+      {
+        "title": "The Nobel Prize in Chemistry 2018 press release",
+        "url": "https://www.nobelprize.org/prizes/chemistry/2018/press-release/"
+      },
+      {
+        "title": "Phage display derived peptides for Alzheimer's disease therapy and diagnosis (Theranostics, 2022)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8899571/"
+      },
+      {
+        "title": "Phage display and protein microarrays to identify Alzheimer's disease autoantibodies (PubMed 31136180)",
+        "url": "https://www.pubmed.gov/31136180/"
+      }
+    ]
   }
 ]

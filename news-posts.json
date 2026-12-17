@@ -101,31 +101,31 @@
     ]
   },
   {
-    "slug": "how-phage-display-works",
-    "title": "How does phage display work, and why do Alzheimer's researchers use it?",
-    "date": "2026-12-14",
+    "slug": "what-is-tau-alzheimers",
+    "title": "What is tau, and why do Alzheimer's researchers watch it so closely?",
+    "date": "2026-12-17",
     "category": "Research explainer",
-    "summary": "Phage display uses viruses that infect bacteria to find peptides that bind a chosen target. Here is how it works, how it applies to Alzheimer's blood markers, and what it cannot tell us yet.",
+    "summary": "Plaques and tangles are both part of Alzheimer's disease, but tau tangles track symptoms more closely. Here is what tau does, how it goes wrong, and what scientists still do not know.",
     "keywords": [
-      "phage display",
-      "biopanning",
-      "Alzheimer's disease biomarkers",
-      "autoantibodies",
-      "peptide library"
+      "tau protein",
+      "Alzheimer's disease",
+      "plaques and tangles",
+      "amyloid",
+      "tau PET"
     ],
-    "body_html": "<p>When a lab says it uses viruses to study Alzheimer's disease, it is fair to wonder what that means. The viruses are bacteriophages, or phages, and they infect bacteria. The technique is called phage display, and it answers a problem researchers face all the time: we know a target, such as a protein in the brain or an antibody in the blood, and we need to find a small molecule that sticks to it.</p>\n<h2>The problem: one match among millions</h2>\n<p>We want a peptide, a short chain of amino acids, that binds a particular target. There are far too many possible sequences to test one at a time. Phage display lets us test millions at once.</p>\n<h2>How the library is built</h2>\n<p>We insert random DNA into the gene for a phage coat protein. Each phage then shows a different short peptide on its surface, and the DNA inside records which peptide it carries. That link means that when a phage binds, we can read its DNA and know the peptide sequence.</p>\n<h2>How the winners are selected</h2>\n<p>The selection is called biopanning. We expose the library to the target, and phages with peptides that fit tend to stick. We wash away the ones that did not stick, then release the ones that held on. Those phages infect fresh bacteria and multiply, which gives a smaller pool with more good binders in it. Researchers usually repeat this three to five times, making the washing tougher each round, and then sequence the DNA of the survivors.</p>\n<p>The method was developed by George Smith in 1985. In 2018 he shared the Nobel Prize in Chemistry with Gregory Winter, who used phage display to evolve antibodies. The first drug from that approach, adalimumab, was approved in 2002 for conditions including rheumatoid arthritis.</p>\n<h2>Where Alzheimer's disease comes in</h2>\n<p>Blood can contain autoantibodies, which are antibodies that react to the body's own proteins. One published study combined phage display with protein microarrays, slides that hold many samples to be tested side by side. It compared serum from 8 people with Alzheimer's disease and 8 healthy controls, then checked candidates in 68 patients and 52 controls. Four peptides could tell the two groups apart.</p>\n<h2>What this cannot tell you yet</h2>\n<p>A peptide that binds well is not the same as a diagnostic test. Phages can stick to plastic and give false hits, and a synthetic peptide may not behave like the one displayed on the phage. The study above was small and needs confirmation in larger and more varied groups. Today, diagnosis relies on spinal fluid tests, PET scans and MRI, and blood tests built on phage display are still under development.</p>\n<h2>If you want to learn more</h2>\n<p>If memory changes are worrying you or someone in your family, a conversation with a doctor is the right place to start. To see how our lab works on these questions, visit the <a href=\"https://guttmannlab.org/\">Guttmann Research Lab home page</a>.</p>",
+    "body_html": "<p>People often hear about plaques and tangles in Alzheimer's disease and ask which one matters more for memory loss. Answering that starts with two proteins, amyloid and tau, and with what tau does in a healthy brain.</p>\n<h2>What tau does</h2>\n<p>Nerve cells are long, and they have to move supplies from one end to the other. Tau is a protein that helps keep the internal transport strands of a nerve cell straight, so materials can travel. In Alzheimer's disease, tau collapses into twisted strands called tangles. The transport strands fall apart, supplies stop moving, and the cell eventually dies.</p>\n<h2>Plaques are a different protein</h2>\n<p>Plaques are clumps of a protein piece called beta amyloid that build up between nerve cells. Tangles form inside the cells. Researchers can follow both in living people with PET scans, which use a tracer that sticks to the protein being measured.</p>\n<h2>Why researchers watch tau so closely</h2>\n<p>Amyloid appears on scans about two decades before symptoms and then levels off fairly early, so the amount of amyloid is a poor guide to how far the disease has progressed. Tau behaves differently. It starts in the entorhinal cortex and nearby areas of the temporal lobe and spreads outward, and the wider it spreads, the more thinking and memory are affected. This is why researchers consider tangles more tightly tied to symptoms than plaques.</p>\n<h2>What is still not known</h2>\n<p>Plaques and tangles are not a simple verdict. In one large autopsy study, nearly a third of older adults who died with no signs of cognitive decline still had these changes in their brains, and scientists are studying why they stayed well. Scientists also say they are not completely sure what causes the cell death and tissue loss in Alzheimer's disease, although plaques and tangles are the prime suspects. Some factors, such as more years of education, appear to soften the effect of tau on thinking, which is another reason two people with similar scans can have different symptoms.</p>\n<h2>If you want to learn more</h2>\n<p>If memory changes are worrying you or someone in your family, a doctor is the right person to ask about which evaluation makes sense. The Alzheimer's Association has a plain language tour of these brain changes: <a href=\"https://alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour-part-2\">Brain Tour, Part 2</a>. You can also visit the <a href=\"https://guttmannlab.org/\">Guttmann Research Lab home page</a> to see the lab's work on Alzheimer's disease.</p>",
     "sources": [
       {
-        "title": "The Nobel Prize in Chemistry 2018 press release",
-        "url": "https://www.nobelprize.org/prizes/chemistry/2018/press-release/"
+        "title": "Alzheimer's Association, Brain Tour Part 2",
+        "url": "https://alz.org/alzheimers-dementia/what-is-alzheimers/brain-tour-part-2"
       },
       {
-        "title": "Phage display derived peptides for Alzheimer's disease therapy and diagnosis (Theranostics, 2022)",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8899571/"
+        "title": "Amyloid and tau PET in Alzheimer's disease research (PMC9157718)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9157718"
       },
       {
-        "title": "Phage display and protein microarrays to identify Alzheimer's disease autoantibodies (PubMed 31136180)",
-        "url": "https://www.pubmed.gov/31136180/"
+        "title": "NIA Alzheimer's.gov, Inside the brain: the role of neuropathology in Alzheimer's disease research",
+        "url": "https://www.alzheimers.gov/es/node/33632"
       }
     ]
   }
